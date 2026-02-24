@@ -1,9 +1,9 @@
 {
-  "name": "get-shit-done-cc",
+  "name": "gsd-cc",
   "version": "1.20.6",
-  "description": "A meta-prompting, context engineering and spec-driven development system for Claude Code, OpenCode, Gemini and Codex by TÂCHES.",
+  "description": "GSD — A meta-prompting, context engineering and spec-driven development system for Claude Code, OpenCode, Gemini and Codex. Forked from get-shit-done by TÂCHES.",
   "bin": {
-    "get-shit-done-cc": "bin/install.js"
+    "gsd-cc": "bin/install.js"
   },
   "files": [
     "bin",
@@ -29,11 +29,11 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/glittercowboy/get-shit-done.git"
+    "url": "git+https://github.com/allsxxing/GSD.git"
   },
-  "homepage": "https://github.com/glittercowboy/get-shit-done",
+  "homepage": "https://github.com/allsxxing/GSD",
   "bugs": {
-    "url": "https://github.com/glittercowboy/get-shit-done/issues"
+    "url": "https://github.com/allsxxing/GSD/issues"
   },
   "engines": {
     "node": ">=16.7.0"
